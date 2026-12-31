@@ -1,9 +1,9 @@
-[[email:greeting_no_name]],
+Hello,
 
-{user.name} has just registered on {site_title}!
-
+{user.username} has just registered on {site_title}!
+<!-- IF user.email -->
 For your reference, their email address is "{user.email}"
-
+<!-- END -->
 
 Thanks,
 {site_title}
